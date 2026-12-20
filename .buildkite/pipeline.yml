@@ -1,0 +1,9 @@
+steps:
+  - label: ":rocket: session"
+    command: "node agent/bk-agent.mjs"
+    agents:
+      queue: "hosted-linux"
+    env:
+      KEEP_ALIVE_MINUTES: "55"
+    timeout_in_minutes: 60
+    
